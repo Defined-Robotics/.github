@@ -60,7 +60,7 @@ defined compile && defined run
 
 ## Status
 
-Developer preview. The platform compiles and runs tasks end-to-end in simulation. Reference hardware kit ($149-199) is in PCB fabrication.
+Developer preview. The platform compiles and runs tasks end-to-end in simulation. 
 
 ## License
 
